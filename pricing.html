@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Calculator - RFP Automation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="dashboard.html" class="navbar-brand">RFP Automation</a>
+    <ul class="navbar-nav">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="technical.html">Technical</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="proposal.html">Proposal</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container">
+    <h1 class="page-title">Pricing Calculator</h1>
+    <p style="margin-bottom: 2rem; color: #666; word-wrap: break-word; line-height: 1.8;">
+      <strong>RFP:</strong> <span id="rfpTitle">Loading...</span><br>
+      <strong>Selected SKU:</strong> <span id="selectedSku">Loading...</span>
+    </p>
+
+    <!-- Pricing Input Card -->
+    <div class="card">
+      <h2 class="card-title">Pricing Details</h2>
+      
+      <table class="pricing-table">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Value</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Quantity (meters)</strong></td>
+            <td>
+              <input type="number" id="quantity" value="1500" oninput="calculateTotal()">
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Unit Price (₹/meter)</strong></td>
+            <td>
+              <input type="number" id="unitPrice" value="480" oninput="calculateTotal()">
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Testing Cost (₹)</strong></td>
+            <td>
+              <input type="number" id="testCost" value="2500" oninput="calculateTotal()">
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Summary Box -->
+      <div class="summary-box">
+        <h3 style="color: #1a1a2e; margin-bottom: 1rem;">Pricing Summary</h3>
+        
+        <div class="summary-row">
+          <span>Material Total:</span>
+          <span id="materialTotal">₹0</span>
+        </div>
+        
+        <div class="summary-row">
+          <span>Testing Cost:</span>
+          <span id="testingCost">₹0</span>
+        </div>
+        
+        <div class="summary-row total">
+          <span>Total Bid Value:</span>
+          <span id="totalBid">₹0</span>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button class="btn btn-secondary" onclick="window.location.href='technical.html'">← Back to Technical</button>
+        <button class="btn btn-success" onclick="generateProposal()">Generate Proposal PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/pricing.js"></script>
+</body>
+</html>

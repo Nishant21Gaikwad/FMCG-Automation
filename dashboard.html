@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RFP Dashboard - Asian Paints Tendering</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="dashboard.html" class="navbar-brand">RFP Automation</a>
+    <ul class="navbar-nav">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="#" id="technicalLink">Technical</a></li>
+      <li><a href="#" id="pricingLink">Pricing</a></li>
+      <li><a href="#" id="proposalLink">Proposal</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container">
+    <h1 class="page-title">RFP Dashboard</h1>
+
+    <!-- KPI Cards -->
+    <div class="kpi-container">
+      <div class="kpi-card">
+        <div class="kpi-label">Open RFPs</div>
+        <div class="kpi-value kpi-highlight" id="openRfps">0</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Due Soon</div>
+        <div class="kpi-value" id="dueSoon">0</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Avg Response Time</div>
+        <div class="kpi-value" id="avgTime">24h</div>
+      </div>
+    </div>
+
+    <!-- RFP Table Card -->
+    <div class="card">
+      <h2 class="card-title">Active RFP Requests</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>RFP Title</th>
+              <th>Due Date</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="rfpTableBody">
+            <!-- Dynamic content will be inserted here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

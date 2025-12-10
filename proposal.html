@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposal Generator - RFP Automation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="dashboard.html" class="navbar-brand">RFP Automation</a>
+    <ul class="navbar-nav">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="technical.html">Technical</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="proposal.html">Proposal</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container">
+    <h1 class="page-title">Proposal Generator</h1>
+
+    <!-- Proposal Preview -->
+    <div class="proposal-preview" id="proposalContent">
+      
+      <!-- Header Section -->
+      <div class="proposal-section">
+        <h2 style="color: #1a1a2e; text-align: center; border-bottom: 3px solid #FFD500; padding-bottom: 1rem;">
+          RFP PROPOSAL DOCUMENT
+        </h2>
+        <p style="text-align: center; color: #666; margin-top: 1rem;">
+          Asian Paints Tendering System
+        </p>
+        <p style="text-align: center; color: #666; margin-bottom: 1rem;">
+          Generated on: <span id="generatedDate"></span>
+        </p>
+      </div>
+
+      <!-- RFP Information -->
+      <div class="proposal-section">
+        <h3>RFP Information</h3>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">RFP Title:</span>
+            <span class="info-value" id="proposalRfpTitle">-</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">RFP ID:</span>
+            <span class="info-value" id="proposalRfpId">-</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Due Date:</span>
+            <span class="info-value" id="proposalDueDate">-</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Status:</span>
+            <span class="info-value" id="proposalStatus">-</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SKU Selection -->
+      <div class="proposal-section">
+        <h3>Selected Product SKU</h3>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">SKU Code:</span>
+            <span class="info-value" id="proposalSku">-</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Specification Match:</span>
+            <span class="info-value" id="proposalMatch">-</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technical Specifications -->
+      <div class="proposal-section">
+        <h3>Technical Specifications</h3>
+        <table style="width: 100%; margin-top: 1rem;">
+          <tbody id="proposalSpecs">
+            <!-- Dynamic specs will be inserted here -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pricing Details -->
+      <div class="proposal-section">
+        <h3>Pricing Breakdown</h3>
+        <table style="width: 100%; margin-top: 1rem;">
+          <tbody id="proposalPricing">
+            <!-- Dynamic pricing will be inserted here -->
+          </tbody>
+        </table>
+        <div style="background-color: #fffef0; border: 2px solid #FFD500; padding: 1rem; margin-top: 1rem; border-radius: 5px;">
+          <div style="display: flex; justify-content: space-between; font-size: 1.2rem; font-weight: bold; color: #1a1a2e;">
+            <span>Total Bid Value:</span>
+            <span id="proposalTotalBid">₹0</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-bar" style="margin-top: 2rem;">
+      <button class="btn btn-secondary" onclick="window.location.href='pricing.html'">← Back to Pricing</button>
+      <button class="btn btn-success" onclick="downloadPDF()">Download PDF</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/proposal.js"></script>
+</body>
+</html>

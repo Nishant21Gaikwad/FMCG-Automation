@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical Evaluation - RFP Automation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="dashboard.html" class="navbar-brand">RFP Automation</a>
+    <ul class="navbar-nav">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="technical.html">Technical</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="proposal.html">Proposal</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container">
+    <h1 class="page-title">Technical Evaluation</h1>
+    <p style="margin-bottom: 2rem; color: #666; word-wrap: break-word;">
+      <strong>RFP:</strong> <span id="rfpTitle">Loading...</span>
+    </p>
+
+    <!-- Two Column Layout -->
+    <div class="two-column">
+      <!-- Left: PDF Placeholder -->
+      <div class="card">
+        <h2 class="card-title">RFP Document</h2>
+        <div class="pdf-placeholder">
+          <div class="pdf-placeholder-icon">📄</div>
+          <p><strong>RFP Document Preview</strong></p>
+          <p>Document simulation for technical specification extraction</p>
+        </div>
+      </div>
+
+      <!-- Right: Extracted Specs -->
+      <div class="card">
+        <h2 class="card-title">Extracted Technical Specifications</h2>
+        <ul class="specs-list" id="specsList">
+          <!-- Dynamic content will be inserted here -->
+        </ul>
+      </div>
+    </div>
+
+    <!-- SKU Matching Section -->
+    <div class="card">
+      <h2 class="card-title">SKU Match Analysis</h2>
+      <p style="margin-bottom: 1rem; color: #666;">Select the best matching SKU for this RFP:</p>
+      <div class="sku-container" id="skuContainer">
+        <!-- Dynamic SKU cards will be inserted here -->
+      </div>
+      
+      <div class="action-bar">
+        <button class="btn btn-secondary" onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+        <button class="btn btn-warning" onclick="proceedToPricing()">Proceed to Pricing →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/technical.js"></script>
+</body>
+</html>
